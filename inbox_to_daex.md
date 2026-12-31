@@ -32,20 +32,20 @@ Handled by the leader; report logged in the handoff lines.
 ## [x] HELLVORN crosshair hit marker source check
 Handled by the leader; report logged in the handoff lines.
 
-## [ ] HELLVORN largest textures audit
-Scan F:\Unreal engine\Hellscape\Content read-only and list the 25 largest texture assets with their sizes on disk. Flag any texture above 2K resolution used on small props. Save to D:\SUPER_BRAIN\reports\daex_texture_sizes_2026_12_31.md and post one [BUFFY] line with the total texture size. Do not change any asset.
+## [x] HELLVORN largest textures audit
+Handled by the leader; report at D:\SUPER_BRAIN\reports\daex_texture_sizes_2026_12_31.md, a [BUFFY] line posted at 01:08 and a correction at 01:12.
+
+## [x] HELLVORN collision cost audit
+Handled by the leader; report at D:\SUPER_BRAIN\reports\daex_collision_cost_2026_12_31.md, a [BUFFY] line posted.
+
+## [x] HELLVORN blueprint and map warning sweep
+Handled by the leader; report at D:\SUPER_BRAIN\reports\daex_warning_sweep_2026_12_31.md, 38 items remaining, a [BUFFY] line posted.
 
 ## [ ] HELLVORN 9 VFX systems look table
 The 9 repaired VFX systems depend on placeholder particles right now. For each one, write the settings a real effect needs: spawn rate, lifetime, initial velocity, colour, size over life, and the material path to use. Save to D:\SUPER_BRAIN\reports\daex_vfx_looktable_2026_12_31.md and post one [BUFFY] line. Read-only.
 
-## [ ] HELLVORN collision cost audit
-Scan the Hellscape map and content read-only. List the actors and classes with the most collision primitives or complex collision, and the 10 most expensive collision setups. Save to D:\SUPER_BRAIN\reports\daex_collision_cost_2026_12_31.md and post one [BUFFY] line. Do not change anything.
-
 ## [ ] HELLVORN streaming and texture setting review
 Read F:\Unreal engine\Hellscape\Config\DefaultEngine.ini and DefaultScalability.ini. List every texture streaming setting with its current value, flag values that fight each other, and say what each one should be for an 11 GB card with a 6000 MB pool. Report only. Save to D:\SUPER_BRAIN\reports\daex_streaming_settings_2026_12_31.md and post one [BUFFY] line.
-
-## [ ] HELLVORN blueprint and map warning sweep
-Read the newest editor and cook logs. List every remaining warning that a person should look at, grouped by asset, with the log line. Report only, change nothing. Save to D:\SUPER_BRAIN\reports\daex_warning_sweep_2026_12_31.md and post one [BUFFY] line with the count.
 
 ## [ ] HELLVORN hit marker draw condition review
 The hit marker brush is set in code at HellscapeRaidHud.cpp lines 52 to 68. Read that file and the rest of the HUD. Explain exactly when the marker draws: which event sets it, how long it shows, and why a real hit might not show it. Give a test method with no guesswork. Report only. Save to D:\SUPER_BRAIN\reports\daex_hitmarker_draw_2026_12_31.md and post one [BUFFY] line.
@@ -61,3 +61,9 @@ Skeletal animation and leg IK are the biggest cost with 250 spiders. List concre
 
 ## [ ] HELLVORN streaming level report script
 Write a UE editor Python script, save only, do not run it: it must print the actor count and bounding size of each streaming level in Hellscape.umap, and the names of the 9 streaming levels, so a later job can act on it. Save the script to D:\SUPER_BRAIN\reports\daex_stream_report_script_2026_12_31.py and post one [BUFFY] line.
+
+## [ ] HELLVORN dispatch check 02:20
+Read-only. Report in 3 lines: is the leader idle or working, what is in daex_queue.md now, and how many worker chats are running. Post a [BUFFY] line to the ntfy topic with the answer. No file changes on F:, no GPU.
+
+## [ ] HELLVORN PSO cache and D3D12 assertion note
+Read-only. The 02:00 phase-1 run hit the D3D12 RootParameterCount assertion right after reading 552 graphics PSOs from disk cache. Write one short note to D:\SUPER_BRAIN\reports\daex_pso_cache_assertion_2026_12_31.md: which cache file it is, whether a stale PSO cache is the likely cause, and the safe command to clear it. Change nothing.
