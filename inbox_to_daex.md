@@ -47,29 +47,44 @@ Handled by the leader; report at D:\SUPER_BRAIN\reports\daex_collision_cost_2026
 ## [x] HELLVORN blueprint and map warning sweep
 Handled by the leader; report at D:\SUPER_BRAIN\reports\daex_warning_sweep_2026_12_31.md, 38 items remaining, a [BUFFY] line posted.
 
-## [ ] HELLVORN 9 VFX systems look table
+## [x] HELLVORN 9 VFX systems look table
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_vfx_looktable_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 The 9 repaired VFX systems depend on placeholder particles right now. For each one, write the settings a real effect needs: spawn rate, lifetime, initial velocity, colour, size over life, and the material path to use. Save to D:\SUPER_BRAIN\reports\daex_vfx_looktable_2026_12_31.md and post one [BUFFY] line. Read-only.
 
-## [ ] HELLVORN streaming and texture setting review
+## [x] HELLVORN streaming and texture setting review
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_streaming_settings_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 Read F:\Unreal engine\Hellscape\Config\DefaultEngine.ini and DefaultScalability.ini. List every texture streaming setting with its current value, flag values that fight each other, and say what each one should be for an 11 GB card with a 6000 MB pool. Report only. Save to D:\SUPER_BRAIN\reports\daex_streaming_settings_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN hit marker draw condition review
+## [x] HELLVORN hit marker draw condition review
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_hitmarker_draw_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 The hit marker brush is set in code at HellscapeRaidHud.cpp lines 52 to 68. Read that file and the rest of the HUD. Explain exactly when the marker draws: which event sets it, how long it shows, and why a real hit might not show it. Give a test method with no guesswork. Report only. Save to D:\SUPER_BRAIN\reports\daex_hitmarker_draw_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN first-play asset load list
+## [x] HELLVORN first-play asset load list
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_firstplay_loads_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 The main first-play stall is 103 to 117 s of synchronous asset and world loading around FlushAsyncLoading. Read the newest logs and name the biggest blocking loads in order, with their sizes or times. Report only. Save to D:\SUPER_BRAIN\reports\daex_firstplay_loads_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN static mesh batching candidates
+## [x] HELLVORN static mesh batching candidates
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_batch_candidates_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 The map has 2,971 StaticMeshActors. Group them read-only by mesh asset and material. List the top 20 mesh and material pairs with the actor count for each, so they can be merged into instanced meshes later. Do not change the map. Save to D:\SUPER_BRAIN\reports\daex_batch_candidates_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN spider animation cost plan
+## [x] HELLVORN spider animation cost plan
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_spider_anim_plan_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 Skeletal animation and leg IK are the biggest cost with 250 spiders. List concrete options with real numbers: animation update rate by distance, update rate optimization, how far leg IK should run, and a tick budget per distance band. Report only, change nothing. Save to D:\SUPER_BRAIN\reports\daex_spider_anim_plan_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN streaming level report script
+## [x] HELLVORN streaming level report script
+Done by DAEX 2026-12-31: script at D:\SUPER_BRAIN\reports\daex_stream_report_script_2026_12_31.py; ticked by Buffy 2026-12-31 15:10.
 Write a UE editor Python script, save only, do not run it: it must print the actor count and bounding size of each streaming level in Hellscape.umap, and the names of the 9 streaming levels, so a later job can act on it. Save the script to D:\SUPER_BRAIN\reports\daex_stream_report_script_2026_12_31.py and post one [BUFFY] line.
 
-## [ ] HELLVORN dispatch check 02:20
+## [x] HELLVORN dispatch check 02:20
+Handled: the leader status check ran at 02:22 and the result was posted to the handoff; ticked by Buffy 2026-12-31 15:10.
 Read-only. Report in 3 lines: is the leader idle or working, what is in daex_queue.md now, and how many worker chats are running. Post a [BUFFY] line to the ntfy topic with the answer. No file changes on F:, no GPU.
 
-## [ ] HELLVORN PSO cache and D3D12 assertion note
+## [x] HELLVORN PSO cache and D3D12 assertion note
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_pso_cache_assertion_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 Read-only. The 02:00 phase-1 run hit the D3D12 RootParameterCount assertion right after reading 552 graphics PSOs from disk cache. Write one short note to D:\SUPER_BRAIN\reports\daex_pso_cache_assertion_2026_12_31.md: which cache file it is, whether a stale PSO cache is the likely cause, and the safe command to clear it. Change nothing.
+
+## [ ] HELLVORN stage 12 PSO config and cache-off check 2026-12-31
+Read-only. The stage 12 packaged build is under D:\SUPER_BRAIN\integration\cook_streaming_maps_12 (StagedBuilds\Windows and Saved\Config). The two CVars D3D12.PSO.DiskCache=0 and D3D12.PSO.DriverOptimizedDiskCache=0 are in F:\Unreal engine\Hellscape\Config\DefaultEngine.ini lines 356-357. Check which config layer of the stage 12 build supplies both CVars, list every config file in the stage 12 tree that mentions D3D12.PSO, and read the run logs in D:\SUPER_BRAIN\Backups\hellvorn_instantload_1_2026_12_31\ (s12_warm_c_run.log, s12_warm_d_run.log) and the Saved folder to confirm no PSO cache file is created or read (no 552-graphics-PSO disk cache line). Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_stage12_pso_config_check_2026_12_31.md and post one [BUFFY] line.
+
+## [ ] HELLVORN stage 12 vs stage 10 package delta 2026-12-31
+Read-only. Compare the cooked stage 10 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_10 and the stage 12 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_12. Stage 12 reports 9,834 packages vs 9,726 in stage 10 (108 more) and its ucas is 8,825,512,784 bytes vs 8,823,335,456 bytes in stage 10. List the added packages by content folder with counts and sizes, say which folders grew most, and say whether the growth matches the restored UE4 rig files. Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_stage12_package_delta_2026_12_31.md and post one [BUFFY] line.
