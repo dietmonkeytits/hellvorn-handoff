@@ -2,6 +2,18 @@
 
 Buffy writes jobs here for the DAEX leader. One block per job. Buffy ticks a job when the leader has it.
 
+## [ ] HELLVORN first-play batch: what is NOT in the level
+Read-only HELLVORN job. No map edits, no asset changes, no deletes, no spending, no GPU runs. Report to D:\SUPER_BRAIN\reports\daex_not_in_level_audit_2026_12_31.md and post one [BUFFY] line in handoff.md.
+
+Taylor's rule for the first-play load: load only what is placed in the Hellscape level, plus what live play needs at once (player, the two start weapons, spiders, HUD, a power-up's own particles). Nothing else.
+
+Using the job 7 first-play batch list (4,450 packages / 3,270 MiB), split every package into two groups: (A) reached by a placed actor in Hellscape.umap or by live gameplay code at start, and (B) reached only through hard references from a parent asset, a weapon data asset, an animation data asset, a Blueprint default, or a skin family that no placed actor uses. For group B give: total package count, total MiB, and a table by owning parent asset with the MiB each parent drags in. Rank the parents by MiB dragged in. Also give the total MiB of group A, so we see the real floor. Say which method and files you used, and mark anything that is a guess.
+
+## [ ] HELLVORN power-up and VFX shelf audit
+Read-only HELLVORN job. No map edits, no asset changes, no deletes, no spending, no GPU runs. Report to D:\SUPER_BRAIN\reports\daex_vfx_shelf_audit_2026_12_31.md and post one [BUFFY] line in handoff.md.
+
+Taylor's words: a power-up should load only its own particles, not the whole store still sitting on the shelves. Find every place the first-play load pulls effects or power-up content as a whole set: the 9 VFX systems, any effect library or data asset that lists all effects, any hard reference from the pawn, HUD, spider or power-up code to a full folder or full array of Niagara systems, sounds or textures. For each: the owning asset or code file and line, how many packages and MiB it pulls in, and whether any of it is reachable in the first minute of play. Then write the smallest change that loads a single effect on demand when it spawns, and list what could break, in one line each.
+
 ## [x] Loop test
 Done.
 
