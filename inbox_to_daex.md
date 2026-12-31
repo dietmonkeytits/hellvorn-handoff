@@ -6,7 +6,7 @@ Buffy writes jobs here for the DAEX leader. One block per job. Buffy ticks a job
 Done: report at D:\SUPER_BRAIN\reports\daex_not_in_level_audit_2026_12_31.md. Result: batch 4,450 pkgs / 3,270.06 MiB split A 4,430 pkgs / 3,267.07 MiB reached by the map plus gameplay code, B only 20 pkgs / 2.99 MiB. So the level-plus-code floor is almost the whole batch.
 
 ## [x] HELLVORN power-up and VFX shelf audit
-Done: report at D:\SUPER_BRAIN\reports\daex_vfx_shelf_audit_2026_12_31.md. Result: the 9 template systems are 1.74 MiB, and the VFX shelves load in the post-play batch (641 pkgs / 427.82 MiB) 31 s after PIE, not in the first-play batch. The one whole-set pull is the catalog-wide ForeachRow in BunkerWeaponWarmup.cpp:150-176.
+Done: report at D:\SUPER_BRAIN\reports\daex_vfx_shelf_audit_2026_12_31.md. Result: the 9 template systems are 1.74 MiB, and the VFX shelves load in the post-play batch (641 pkgs / 427.82 MiB) 31 s after PIE, not in the first-play batch. The one whole-set pull is the catalog-wide ForEachRow in BunkerWeaponWarmup.cpp:150-176.
 
 ## [x] Loop test
 Done.
@@ -88,3 +88,7 @@ Read-only. The stage 12 packaged build is under D:\SUPER_BRAIN\integration\cook_
 
 ## [ ] HELLVORN stage 12 vs stage 10 package delta 2026-12-31
 Read-only. Compare the cooked stage 10 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_10 and the stage 12 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_12. Stage 12 reports 9,834 packages vs 9,726 in stage 10 (108 more) and its ucas is 8,825,512,784 bytes vs 8,823,335,456 bytes in stage 10. List the added packages by content folder with counts and sizes, say which folders grew most, and say whether the growth matches the restored UE4 rig files. Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_stage12_package_delta_2026_12_31.md and post one [BUFFY] line.
+
+## [x] HELLVORN stage 12 warm-boot report short digest 2026-12-31
+Taken by HELLVORN Worker 4 directly 2026-12-31 15:41 (5th chat test job; no queue line).
+Read-only. Read D:\SUPER_BRAIN\reports\daex_stage12_boot_delta_2026_12_31.md. Write a 6-line digest to D:\SUPER_BRAIN\reports\daex_stage12_boot_digest_2026_12_31.md: the two slowest boot steps with their seconds and the single top fix. Hard limits: HELLVORN work only; no Chibi work; read-only on F: and D:\SUPER_BRAIN except the named report; no deleting, no spending, no GPU runs; Reason Low; do not change the model or permissions. Answer in this chat with 3 short lines.
