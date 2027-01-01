@@ -83,30 +83,41 @@ Read-only. Report in 3 lines: is the leader idle or working, what is in daex_que
 Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_pso_cache_assertion_2026_12_31.md; ticked by Buffy 2026-12-31 15:10.
 Read-only. The 02:00 phase-1 run hit the D3D12 RootParameterCount assertion right after reading 552 graphics PSOs from disk cache. Write one short note to D:\SUPER_BRAIN\reports\daex_pso_cache_assertion_2026_12_31.md: which cache file it is, whether a stale PSO cache is the likely cause, and the safe command to clear it. Change nothing.
 
-## [ ] HELLVORN stage 12 PSO config and cache-off check 2026-12-31
+## [x] HELLVORN stage 12 PSO config and cache-off check 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_stage12_pso_config_check_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. The stage 12 packaged build is under D:\SUPER_BRAIN\integration\cook_streaming_maps_12 (StagedBuilds\Windows and Saved\Config). The two CVars D3D12.PSO.DiskCache=0 and D3D12.PSO.DriverOptimizedDiskCache=0 are in F:\Unreal engine\Hellscape\Config\DefaultEngine.ini lines 356-357. Check which config layer of the stage 12 build supplies both CVars, list every config file in the stage 12 tree that mentions D3D12.PSO, and read the run logs in D:\SUPER_BRAIN\Backups\hellvorn_instantload_1_2026_12_31\ (s12_warm_c_run.log, s12_warm_d_run.log) and the Saved folder to confirm no PSO cache file is created or read (no 552-graphics-PSO disk cache line). Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_stage12_pso_config_check_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN stage 12 vs stage 10 package delta 2026-12-31
+## [x] HELLVORN stage 12 vs stage 10 package delta 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_stage12_package_delta_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. Compare the cooked stage 10 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_10 and the stage 12 build under D:\SUPER_BRAIN\integration\cook_streaming_maps_12. Stage 12 reports 9,834 packages vs 9,726 in stage 10 (108 more) and its ucas is 8,825,512,784 bytes vs 8,823,335,456 bytes in stage 10. List the added packages by content folder with counts and sizes, say which folders grew most, and say whether the growth matches the restored UE4 rig files. Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_stage12_package_delta_2026_12_31.md and post one [BUFFY] line.
 
 ## [x] HELLVORN stage 12 warm-boot report short digest 2026-12-31
 Taken by HELLVORN Worker 4 directly 2026-12-31 15:41 (5th chat test job; no queue line).
 Read-only. Read D:\SUPER_BRAIN\reports\daex_stage12_boot_delta_2026_12_31.md. Write a 6-line digest to D:\SUPER_BRAIN\reports\daex_stage12_boot_digest_2026_12_31.md: the two slowest boot steps with their seconds and the single top fix. Hard limits: HELLVORN work only; no Chibi work; read-only on F: and D:\SUPER_BRAIN except the named report; no deleting, no spending, no GPU runs; Reason Low; do not change the model or permissions. Answer in this chat with 3 short lines.
 
-## [ ] HELLVORN D: drive free space and safe cleanup list 2026-12-31
+## [x] HELLVORN D: drive free space and safe cleanup list 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_disk_space_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. D: is nearly full (about 12 GB free reported during the stage 12 run). Scan D:\SUPER_BRAIN and D:\SUPER_BRAIN\integration for the biggest folders and files, especially old cooked stages (cook_streaming_maps_*), old Backups folders and stale exports. List the top 20 space users with sizes, mark which are safe to remove with Taylor's yes and which are protected (models, datasets, live stage, newest backups), and how much each would free. Delete nothing. Hard limits: HELLVORN work only; read-only, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_disk_space_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN boot font-to-SM_Reverb 2 s trace 2026-12-31
+## [x] HELLVORN boot font-to-SM_Reverb 2 s trace 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_boot_reverb_trace_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. In the stage 12 warm boot the gap from the font log line to SM_Reverb takes about 2.05 to 2.09 s (TSC, scene and audio precache). Read the newest stage 12 warm run logs and name exactly what loads in that window, in order, with sizes and times. Then list up to 5 concrete ways to cut it (defer, preload earlier, stop loading unused audio), each with an estimated gain in ms. Report only. Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_boot_reverb_trace_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN weapon soft-ref patch review 2026-12-31
+## [x] HELLVORN weapon soft-ref patch review 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_weapon_softref_review_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only review. Two patches wait to be applied: D:\SUPER_BRAIN\tools\hv_weapon_softref\hv_weapon_softref.patch and hv_weapon_softref_pass2.patch, with HellvornWeaponSoftRef.h/.cpp and apply.md in the same folder. Report at D:\SUPER_BRAIN\reports\hellvorn_weapon_softref_result_2026_12_31.md. Read the patches and the C++ and list every risk you see: compile problems, wrong asset paths, null checks missing, reload or pickup edge cases, the switch default, and anything that could leave the player empty handed. Taylor's rule: no load screens for picking up guns and never empty handed. Report only, apply nothing. Hard limits: HELLVORN work only; read-only on F: and D:\SUPER_BRAIN; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_weapon_softref_review_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN UE4 rig restore lesson 2026-12-31
+## [x] HELLVORN UE4 rig restore lesson 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_ue4_rig_delete_lesson_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. The 2026-12-31 old-rig delete removed 826 files, the stage 12 cook then failed, and all 832 files were restored from backup. The cook log showed 1,084 missing-dependency lines, 3 Unable to load lines, 7 Blueprint errors and 52 PoseSearch index failures from deleted PSS_* schemas and channels. Write a short lesson note: which deleted assets the cook actually needed, the rule a future delete must follow so this cannot happen again (full dependency scan including everything cooked, not just the map and first-play batch), and the exact check to run before deleting. Hard limits: HELLVORN work only; read-only, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_ue4_rig_delete_lesson_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN pair instancing plan review 2026-12-31
+## [x] HELLVORN pair instancing plan review 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_pair_instancing_review_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. The plan D:\SUPER_BRAIN\tools\hv_pair_instancing\apply_pair_instancing.py and undo_pair_instancing.py merge static mesh actor pairs into instanced meshes (2,346 of 2,971 draw calls estimated about 1.4 ms). Read the scripts and the plan report hellvorn_pair_instancing_plan_2026_12_31.md. List risks: breakage of collision or gameplay references, lighting or shadow changes, streaming, multiplayer, and whether the undo really restores the map. Give a safe apply order. Report only, run nothing. Hard limits: HELLVORN work only; read-only; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_pair_instancing_review_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN newest reports index 2026-12-31
+## [x] HELLVORN newest reports index 2026-12-31
+Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_reports_index_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. List every file in D:\SUPER_BRAIN\reports created or changed on 2026-12-31, newest first, with size and a one-line plain summary of what each report found. Mark which are DAEX reports, which are Freebuff lane reports, and which have no matching inbox job. Hard limits: HELLVORN work only; read-only, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_reports_index_2026_12_31.md and post one [BUFFY] line.
+
+## [ ] HELLVORN dispatch smoke test 2027-01-01
+Read-only. One-line check. Read D:\SUPER_BRAIN\tools\factory_switch\state.json and write a 3-line report to D:\SUPER_BRAIN\reports\daex_dispatch_smoke_2027_01_01.md: the factory value, the timestamp, and the current time. Hard limits: HELLVORN work only; Chibi Studios work is paused by Taylor; read-only on F: and D:\SUPER_BRAIN except the named report; no deleting, no spending, no GPU runs, Reason Low; keep the model and permissions. Answer in this chat in one short line.
