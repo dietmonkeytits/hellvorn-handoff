@@ -1,50 +1,39 @@
 # Buffy -> DAEX inbox
 
-Buffy writes jobs here for the DAEX leader. One block per job. The inbox is now a compact list: the full job text for every block below (except the last one) is already in D:\SUPER_BRAIN\tools\daex_keepalive\daex_queue.md. Only open jobs are listed. Taylor's current NO list: no attacker cap (item 7), no spawn dust puff (item 12), no emerge-from-ground animation (none exists). He DOES want new spiders to fade in instead of popping in.
-
-## [ ] HELLVORN menus fix apply order 2027-01-01
-
-## [ ] HELLVORN stage 13 recook and restage order 2027-01-01
-
-## [ ] HELLVORN first person pawn check after load fix 2027-01-01
-
-## [ ] HELLVORN editor timing proof plan 2027-01-01
-
-## [ ] HELLVORN audio gap apply order 2027-01-01
-
-## [ ] HELLVORN keybind conflict fix order 2027-01-01
-
-## [ ] HELLVORN settings persist fix order 2027-01-01
-
-## [ ] HELLVORN first five minutes hint content 2027-01-01
-
-## [ ] HELLVORN raid flow fix order 2027-01-01
-
-## [ ] HELLVORN demon re-enable order 2027-01-01
+Buffy writes jobs here for the DAEX leader. One block per job, always with the full task text. Done jobs are removed from this file and stay ticked in daex_queue.md. Taylor's NO list: no attacker cap (7), no spawn dust puff (12), no emerge-from-ground animation (none exists). He DOES want spiders to fade in on spawn.
 
 ## [ ] HELLVORN unused content second pass 2027-01-01
-
-## [ ] HELLVORN swarm spawn director review 2027-01-01
+Read-only. Do a second cleanup pass on the 648 files larger than 25 MB that the first pass did not byte-scan, plus anything the parked pack check flags. List sizes, references and a safe drop list with the rig-delete lesson applied. No deletes, list only. Hard limits: read-only except the report; no deleting, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_unused_content_pass2_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN spider attack flinch plan 2027-01-01
+Read-only. Taylor said NO to capping the number of attackers, and NO to a spawn dust puff. Find the spider combat code and plan: a severed leg cuts the attack from that side; a short hit flinch; small spiders attack in quick bursts and big ones tank and slam; a collapse death pose; min 60 cm spawn spread; no spawn inside the player view; corpse cleanup after about 10 s; an ichor puff at the hit point; first sight scream; leg sever sound; stair step-edge stall fix. Name exact functions and smallest safe change per item. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_combat_batch_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN gun feel pass plan 2027-01-01
+Read-only. Plan a per-gun feel pass: recoil and kick values per weapon, reload timing matched to the reload animation, ammo pickups feed the right gun, hit marker from the third person assets, muzzle light, shell casings pooled and capped at 40, and a timed weapon swap. Name the classes and properties, and give a value table starting from the current code. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_gun_feel_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN load and frame rate batch plan 2027-01-01
+Read-only. Plan the performance batch: cap the 20 biggest textures, pair instancing (Taylor has not said yes yet, so plan only), prewarm the 3.5 s cold hitch on stage 13, cut particle count per power-up effect, confirm far spiders hold 2 Hz animation, and free C: above 15 GB so the warning stops. Each item: exact files, expected gain, risk, test. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_load_perf_batch_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN world polish batch plan 2027-01-01
+Read-only. Plan the world batch: the 5 lighting changes, fog and post pass, stair footstep sound, door sound that never blocks, tower room audio bed, extract and death screens with a clear next step, pause menu current objective, Wraith player skin once the ParagonWraith pack is moved back, MapCheck back to zero warnings, and demons off until spiders are tuned. Each item: exact files, smallest change, test. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_world_polish_batch_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN heavy visual polish plan 2027-01-01
+Read-only. Taylor wants heavy polish going now, visuals first, using assets already in the project. Read the lighting, fog and post reports. Write a step by step heavy look pass for the single Hellscape level: key light and fill balance, fog density and colour, contrast and gamma, emissive glow in dark rooms, sky or backdrop, and the 3 to 5 post settings that change the most for the least cost. Each item: asset or setting name, current value, target value, cost, and how to see the difference in game. No camera motion, Taylor excluded it. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_heavy_visual_polish_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN UI heavy polish plan 2027-01-01
+Read-only. Taylor chose the title font for all UI. Read the HUD and menu reports. Plan a UI polish pass: apply the title font across menus and HUD with a readable fallback, size and spacing rules, HUD scale at 1080p and 1440p, crosshair and hit marker look, damage number style, and short fade or pop motion on HUD elements. Name the exact widgets and font assets. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_ui_heavy_polish_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN surface and feel polish plan 2027-01-01
+Read-only. Taylor wants feel polish with the third person pack surface sounds and existing assets, no camera motion. Plan: footsteps by surface from the third person pack sounds, landing thump, weapon handling clicks, shell drop sound, reload foley, hit confirm feel, and a short damage vignette. Each item: asset, volume, attenuation, where it hooks in the code, and test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_surface_feel_polish_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN spider look polish plan 2027-01-01
+Read-only. Taylor wants the spiders to look and move well up close. Read the spider close-up look audit. Plan: material and roughness tune, eye or mouth glow, wet sheen in dark rooms, smoother walk cycle blending, hit reactions that read at 5 m, and a proper collapse death pose. Use existing spider assets only. Name the assets, the materials, and the test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_look_polish_plan_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN multiplayer sanity pass 2027-01-01
+Read-only. Check today's changes (editor load fix, spider batch, single level map, weapon soft-ref plan) for multiplayer risk: replication, spawn authority, client hit feedback. List each risk with file and the smallest guard. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_mp_sanity_pass_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN daily what-changed digest 2027-01-01
+Read-only. Build a short digest Taylor reads each morning: the 5 biggest wins, anything broken, and what is next. Read today's reports and write the first digest as the example, then give the one-line rule for making it each day. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_daily_digest_2027_01_01.md and post one [BUFFY] line.
 
 ## [ ] HELLVORN spider spawn fade in plan 2027-01-01
-Read-only. Taylor wants newly spawned spiders to fade in instead of popping in, as a soft replacement for the dropped spawn puff. Find how spiders are spawned and which material instances each spider uses, then write the cheapest fade: dithered or translucent fade over about 0.4 to 0.6 s, the exact material parameter or code line to drive it, whether one dynamic material instance per spider is safe at 250 alive or if a shared timer and batch update is needed, and the frame cost. No dust puff. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_spawn_fade_plan_2027_01_01.md and post one [BUFFY] line.
+Read-only. Taylor wants newly spawned spiders to fade in instead of popping in, as the soft replacement for the dropped spawn puff. Find how spiders are spawned and which material instances they use, then write the cheapest fade: dithered or translucent, about 0.4 to 0.6 s, the exact material parameter or code line to drive it, whether one dynamic material instance per spider is safe at 250 alive or a shared batch update is needed, and the frame cost. No dust puff, no particle spawn. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_spawn_fade_plan_2027_01_01.md and post one [BUFFY] line.
