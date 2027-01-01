@@ -1,6 +1,6 @@
 # Buffy -> DAEX inbox
 
-Buffy writes jobs here for the DAEX leader. One block per job. The inbox is now a compact list: the full job text for every block below is already in D:\SUPER_BRAIN\tools\daex_keepalive\daex_queue.md. Only open jobs are listed. Taylor's current NO list: no attacker cap, no spawn dust puff (12 replaced by the emerge animation job if one exists).
+Buffy writes jobs here for the DAEX leader. One block per job. The inbox is now a compact list: the full job text for every block below is already in D:\SUPER_BRAIN\tools\daex_keepalive\daex_queue.md. Only open jobs are listed. Taylor's current NO list: no attacker cap (item 7), no spawn dust puff (item 12), and no spider emerge-from-ground animation (Taylor confirmed none exists, so item 12 is dropped and the spider emerge check job is cancelled).
 
 ## [ ] HELLVORN menus fix apply order 2027-01-01
 
@@ -45,6 +45,3 @@ Buffy writes jobs here for the DAEX leader. One block per job. The inbox is now 
 ## [ ] HELLVORN multiplayer sanity pass 2027-01-01
 
 ## [ ] HELLVORN daily what-changed digest 2027-01-01
-
-## [ ] HELLVORN spider emerge from ground animation check 2027-01-01
-Read-only. Taylor wants to know if the spider has an animation for crawling out of the ground (burrow, emerge, dig out, unearth or a rise-from-floor montage). Check every spider skeletal mesh and animation asset, including the spider packs, third person packs and any old spider folders, and list any animation whose name or motion fits. If one exists: name the asset, its length, its start and end pose, whether its root stays on the ground plane, and give the exact way to play it on spawn (or on wave start) before the spider runs, with the cost at 250 alive. If none exists: say so plainly and list the closest three candidates. If it exists, item 12 of Taylor's list becomes this emerge animation and the spawn dust puff stays dropped. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_emerge_anim_check_2027_01_01.md and post one [BUFFY] line.
