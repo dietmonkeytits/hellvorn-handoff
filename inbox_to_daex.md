@@ -1,170 +1,6 @@
 # Buffy -> DAEX inbox
 
-Buffy writes jobs here for the DAEX leader. One block per job. Buffy ticks a job when the leader has it.
-
-## [x] HELLVORN first-play batch: what is NOT in the level
-
-## [x] HELLVORN power-up and VFX shelf audit
-
-## [x] Loop test
-
-## [x] Check the 4 Ossuary material warnings
-
-## [x] HELLVORN map weight audit
-
-## [x] HELLVORN enemy spawn code map
-
-## [x] HELLVORN stealth rules summary
-
-## [x] Triage the newest HELLVORN reports
-
-## [x] HELLVORN editor load-time audit
-
-## [x] HELLVORN spider budget summary
-
-## [x] HELLVORN audio first-frame stall audit
-
-## [x] HELLVORN crosshair hit marker source check
-
-## [x] HELLVORN largest textures audit
-
-## [x] HELLVORN collision cost audit
-
-## [x] HELLVORN blueprint and map warning sweep
-
-## [x] HELLVORN 9 VFX systems look table
-
-## [x] HELLVORN streaming and texture setting review
-
-## [x] HELLVORN hit marker draw condition review
-
-## [x] HELLVORN first-play asset load list
-
-## [x] HELLVORN static mesh batching candidates
-
-## [x] HELLVORN spider animation cost plan
-
-## [x] HELLVORN streaming level report script
-
-## [x] HELLVORN dispatch check 02:20
-
-## [x] HELLVORN PSO cache and D3D12 assertion note
-
-## [x] HELLVORN stage 12 PSO config and cache-off check 2026-12-31
-
-## [x] HELLVORN stage 12 vs stage 10 package delta 2026-12-31
-
-## [x] HELLVORN stage 12 warm-boot report short digest 2026-12-31
-
-## [x] HELLVORN D: drive free space and safe cleanup list 2026-12-31
-
-## [x] HELLVORN boot font-to-SM_Reverb 2 s trace 2026-12-31
-
-## [x] HELLVORN weapon soft-ref patch review 2026-12-31
-
-## [x] HELLVORN UE4 rig restore lesson 2026-12-31
-
-## [x] HELLVORN pair instancing plan review 2026-12-31
-
-## [x] HELLVORN newest reports index 2026-12-31
-
-## [x] HELLVORN dispatch smoke test 2027-01-01
-
-## [x] HELLVORN spider animation freeze audit 2027-01-01
-
-## [x] HELLVORN spider stairs climb audit 2027-01-01
-
-## [x] HELLVORN spider visual LOD distance audit 2027-01-01
-
-## [x] HELLVORN editor startup map mismatch audit 2027-01-01
-
-## [x] HELLVORN fire assets crash sweep 2027-01-01
-
-## [x] HELLVORN spider animation asset inventory 2027-01-01
-
-## [x] HELLVORN stage 13 cook and warm-boot plan review 2027-01-01
-
-## [x] HELLVORN level stair geometry inventory 2027-01-01
-
-## [x] HELLVORN newest reports index 2027-01-01
-
-## [x] HELLVORN menus and settings fix list 2027-01-01
-
-## [x] HELLVORN power-up VFX per-effect load plan 2027-01-01
-
-## [x] HELLVORN spider aggro range and large spider speed audit 2027-01-01
-
-## [x] HELLVORN spider idle motion at mass spawn design 2027-01-01
-
-## [x] HELLVORN weapon pickup soft-ref apply plan 2027-01-01
-
-## [x] HELLVORN texture cap apply plan 2027-01-01
-
-## [x] HELLVORN cold hitch and first load cut plan 2027-01-01
-
-## [x] HELLVORN old rig cut 1b pin plan 2027-01-01
-
-## [x] HELLVORN visual check list for Taylor 2027-01-01
-
-## [x] HELLVORN lighting fog and post polish plan 2027-01-01
-
-## [x] HELLVORN spawn facing and far enemy LOD verification 2027-01-01
-
-## [x] HELLVORN spider close-up look audit 2027-01-01
-
-## [x] HELLVORN newest player log error sweep 2027-01-01
-
-## [x] HELLVORN settings and save persistence audit 2027-01-01
-
-## [x] HELLVORN input and keybind conflict audit 2027-01-01
-
-## [x] HELLVORN HUD readability and hit feedback audit 2027-01-01
-
-## [x] HELLVORN audio ambience and 3D sound gap list 2027-01-01
-
-## [x] HELLVORN multiplayer readiness check for recent changes 2027-01-01
-
-## [x] HELLVORN co-op extraction loop flow review 2027-01-01
-
-## [x] HELLVORN first five minutes onboarding review 2027-01-01
-
-## [x] HELLVORN unused content safe cleanup candidates 2027-01-01
-
-## [x] HELLVORN demon roster status and re-enable plan 2027-01-01
-
-## [x] HELLVORN editor play-in-editor load fix apply plan 2027-01-01
-
-## [x] HELLVORN editor config and staging cleanup plan 2027-01-01
-
-## [x] HELLVORN HUD widget mismatch fix plan 2027-01-01
-
-## [x] HELLVORN dead settings plan 2027-01-01
-
-## [x] HELLVORN map warnings cleanup plan 2027-01-01
-
-## [x] HELLVORN hit feedback and crosshair marker plan 2027-01-01
-
-## [x] HELLVORN pair instancing apply plan 2027-01-01
-
-## [x] HELLVORN stage 13 recook and restage plan after map edits 2027-01-01
-
-## [x] HELLVORN editor load fix after-check plan 2027-01-01
-
-## [x] HELLVORN parked content safety check 2027-01-01
-
-## [x] HELLVORN spider scream sounds wiring plan 2027-01-01
-
-## [x] HELLVORN damage numbers wiring plan 2027-01-01
-
-## [x] HELLVORN HUD fix apply order 2027-01-01
-
-## [x] HELLVORN weapon soft-ref apply order 2027-01-01
-
-## [x] HELLVORN texture cap apply order 2027-01-01
-
-## [x] HELLVORN cold hitch fix apply order 2027-01-01
-
-## [x] HELLVORN pair instancing apply order 2027-01-01
+Buffy writes jobs here for the DAEX leader. One block per job. Only open jobs live in this file now: done jobs are ticked in D:\SUPER_BRAIN\tools\daex_keepalive\daex_queue.md and the report folder, keep them there.
 
 ## [ ] HELLVORN menus fix apply order 2027-01-01
 Read-only. Turn the menus and settings fix list into a step by step apply order for a hands-on chat: which buttons do nothing, which settings are dead, the exact widget or C++ change each, compile and test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_menus_fix_apply_order_2027_01_01.md and post one [BUFFY] line.
@@ -201,3 +37,24 @@ Read-only. Do a second cleanup pass on the 648 files larger than 25 MB that the 
 
 ## [ ] HELLVORN swarm spawn director review 2027-01-01
 Read-only. Taylor wants the swarm behaviours inside his existing multiplayer mass spawn system. When capy_swarm_spawn_director_design_2027_01_01.md exists, review it: confirm it extends the existing system only, no new manager or replication, the six behaviours are covered, cost at 250 alive, and give a safe apply order. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_swarm_director_review_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN spider attack cap and flinch plan 2027-01-01
+Read-only. Taylor wants combat to feel fair and solid. Find the spider attack code and give a plan: cap simultaneous attackers at about 4, add a short hit flinch, and make a severed leg cut the attack from that side. Name the exact functions and the smallest safe change plus the test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_attack_cap_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN hit and spawn VFX plan 2027-01-01
+Read-only. Plan two cheap effects using assets already in the project: an ichor puff at the hit point and a dust puff when a spider spawns. Say where the spawn and hit events are, how to pool the effects, the count cap so 250 spiders stay fast, and the test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_hit_spawn_vfx_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN gun feel pass plan 2027-01-01
+Read-only. Plan a per-gun feel pass: recoil and kick values per weapon, reload timing matched to the reload animation, shell casings pooled and capped at 40, muzzle light, and a timed weapon swap. Name the classes and properties, and give a value table starting from the current code. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_gun_feel_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN corpse cleanup and spread audit 2027-01-01
+Read-only. At 250 spiders, audit what happens to dead bodies and clustered spawns. Give a plan for corpse cleanup after about 10 seconds, a minimum 60 cm spread between spawns, and no spawn inside the player's view. Name the code and the cost per tick. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_corpse_spread_audit_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN extract and death screen fix order 2027-01-01
+Read-only. Read the raid flow and HUD reports, then write a fix order so the extract screen and the death screen each show one clear next step and the pause menu shows the current objective. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_end_screen_fix_order_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN multiplayer sanity pass 2027-01-01
+Read-only. Check today's changes (editor load fix, spider batch, single level map, weapon soft-ref plan) for multiplayer risk: replication, spawn authority, client hit feedback. List each risk with file and the smallest guard. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_mp_sanity_pass_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN daily what-changed digest 2027-01-01
+Read-only. Build a short digest Taylor reads each morning: the 5 biggest wins, anything broken, and what is next. Read today's reports and write the first digest as the example, then give the one-line rule for making it each day. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_daily_digest_2027_01_01.md and post one [BUFFY] line.
