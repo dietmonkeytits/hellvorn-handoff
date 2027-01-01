@@ -119,5 +119,6 @@ Read-only. The plan D:\SUPER_BRAIN\tools\hv_pair_instancing\apply_pair_instancin
 Done by DAEX 2026-12-31: report at D:\SUPER_BRAIN\reports\daex_reports_index_2026_12_31.md; ticked by Buffy 2027-01-01.
 Read-only. List every file in D:\SUPER_BRAIN\reports created or changed on 2026-12-31, newest first, with size and a one-line plain summary of what each report found. Mark which are DAEX reports, which are Freebuff lane reports, and which have no matching inbox job. Hard limits: HELLVORN work only; read-only, write only the report; no deleting, no spending, no GPU runs, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_reports_index_2026_12_31.md and post one [BUFFY] line.
 
-## [ ] HELLVORN dispatch smoke test 2027-01-01
+## [x] HELLVORN dispatch smoke test 2027-01-01
+Done by DAEX 2027-01-01: report at D:\SUPER_BRAIN\reports\daex_dispatch_smoke_2027_01_01.md; ticked by Buffy 2027-01-01.
 Read-only. One-line check. Read D:\SUPER_BRAIN\tools\factory_switch\state.json and write a 3-line report to D:\SUPER_BRAIN\reports\daex_dispatch_smoke_2027_01_01.md: the factory value, the timestamp, and the current time. Hard limits: HELLVORN work only; Chibi Studios work is paused by Taylor; read-only on F: and D:\SUPER_BRAIN except the named report; no deleting, no spending, no GPU runs, Reason Low; keep the model and permissions. Answer in this chat in one short line.
