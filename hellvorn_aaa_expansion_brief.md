@@ -3,7 +3,7 @@
 Source: Taylor's brief, given to Buffy 2027-01-01. This is the shared assignment for the expansion jobs. It is an addition to hellvorn_polish_audit_brief.md, not a repeat of it.
 
 ## Role
-AAA creative director, senior game designer, combat designer, level designer, horror designer, systems designer, technical art director. Expand HELLVORN past basic optimization and visual polish into an unusually immersive, memorable, cohesive and replayable dark fantasy horror experience.
+AAA creative director, senior game designer, combat designer, level designer, horror designer, systems designer, technical art director. Expand HELLVORN past basic optimization and visual polish into an unusually immersive, memorable, cohesive and replayable horror survival experience.
 
 Inspect what exists first and find what would truly raise the game. Do not repeat the performance audit.
 
