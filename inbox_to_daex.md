@@ -148,34 +148,23 @@ Buffy writes jobs here for the DAEX leader. One block per job. Buffy ticks a job
 
 ## [x] HELLVORN stage 13 recook and restage plan after map edits 2027-01-01
 
-## [ ] HELLVORN editor load fix after-check plan 2027-01-01
-Read-only.
-Read D:\SUPER_BRAIN\reports\hellvorn_editor_load_fix_applied_2027_01_01.md and the newest editor log. List the exact log lines and steps Taylor uses after an editor restart to verify the PIE load time fixes (pawn gate, PIE warmup skip, SK_SpikedDecayedDemon soft path, parked content), what to check for missing assets from the parked packs, and how to move one pack back if needed. Report only.
-Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_editor_load_aftercheck_plan_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN editor load fix after-check plan 2027-01-01
 
-## [ ] HELLVORN parked content safety check 2027-01-01
-Read-only. 14 unused packs (7,832 files, 30.2 GB) were moved from Content\ to F:\Unreal engine\Hellscape_ContentParked\ParkedFromContent\ to speed the asset scan (manifest PARK_MANIFEST_2027_01_01.json). Confirm nothing in code, config, cook, blueprints, maps or the staged build referenced them, list the 648 files over 25 MB that were not byte-scanned and check those too, and say whether any pack must be moved back. Give the exact rollback command set. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_parked_content_check_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN parked content safety check 2027-01-01
 
-## [ ] HELLVORN spider scream sounds wiring plan 2027-01-01
-Read-only. Taylor has screaming creature sounds in the project (crawler and others). Find them (SoundCue/SoundWave/MetaSound under Content audio folders), then write the exact wiring so small and large spiders play them on idle, aggro, attack and death, with volume and attenuation scaled by spider size, and no per-spider cost at 250 alive. Include risk and test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_sounds_apply_plan_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN spider scream sounds wiring plan 2027-01-01
 
-## [ ] HELLVORN damage numbers wiring plan 2027-01-01
-Read-only. Taylor wants floating damage numbers that pop off the enemy on hit, red and larger for crits on head hits or leg severs. Write the exact wiring plan: where damage and hit bone are known, pooled widget, screen placement, stack offset for rapid hits, life and pop animation, bDamageNumbers as the on/off, multiplayer-safe, cost at 250 spiders. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_damage_numbers_apply_plan_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN damage numbers wiring plan 2027-01-01
 
-## [ ] HELLVORN HUD fix apply order 2027-01-01
-Read-only. Read the HUD widget mismatch reports. Turn the fix into a step by step apply order for a hands-on chat: files, backups, C++ change, blueprint null checks, compile, and the in-game test that proves the Accessed None warnings are gone and the HUD guard assigns. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_hud_fix_apply_order_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN HUD fix apply order 2027-01-01
 
-## [ ] HELLVORN weapon soft-ref apply order 2027-01-01
-Read-only. Turn the weapon soft-ref plan into a step by step apply order for a hands-on chat: files, backups, build, one pickup test with two weapons, rollback. No load screen on pickup, never empty handed, start guns slot 01 automatic rifle and slot 02 pistol. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_weapon_softref_apply_order_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN weapon soft-ref apply order 2027-01-01
 
-## [ ] HELLVORN texture cap apply order 2027-01-01
-Read-only. Turn the texture cap plan into a step by step apply order for a hands-on chat: which textures, target sizes, how to set them without breaking materials, expected memory saved, A/B look check, rollback. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_texture_cap_apply_order_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN texture cap apply order 2027-01-01
 
-## [ ] HELLVORN cold hitch fix apply order 2027-01-01
-Read-only. Turn the cold hitch and first load plan into a step by step apply order for a hands-on chat: files, backups, build, timing test with the new editor load fix in place, rollback. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_cold_hitch_apply_order_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN cold hitch fix apply order 2027-01-01
 
-## [ ] HELLVORN pair instancing apply order 2027-01-01
-Read-only. Turn the pair instancing plan into a step by step apply order for a hands-on chat, with visual A/B test and rollback. Taylor has not said yes yet, so this is the order he can approve. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_pair_instancing_apply_order_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN pair instancing apply order 2027-01-01
 
 ## [ ] HELLVORN menus fix apply order 2027-01-01
 Read-only. Turn the menus and settings fix list into a step by step apply order for a hands-on chat: which buttons do nothing, which settings are dead, the exact widget or C++ change each, compile and test steps. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_menus_fix_apply_order_2027_01_01.md and post one [BUFFY] line.
