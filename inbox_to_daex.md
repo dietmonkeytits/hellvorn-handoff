@@ -99,14 +99,14 @@ Hard limits: HELLVORN work only; Chibi Studios is paused; read-only on F: and D:
 ## [ ] HELLVORN weapon pickup soft-ref apply plan 2027-01-01
 Read-only. Read D:\SUPER_BRAIN\reports\capy_weapon_softref_review_2027_01_01.md and the weapon code and patches in D:\SUPER_BRAIN\tools\hv_weapon_softref. Taylor approved the soft-ref plan: no load screen when picking up or switching guns, never empty handed, keep start guns slot 01 automatic rifle and slot 02 pistol. Write the exact apply order (files, backups, build, one pickup test with 2 weapons), every risk and its fallback. Report only, apply nothing. Hard limits: HELLVORN work only; Chibi Studios is paused; read-only on F: and D:\SUPER_BRAIN except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_weapon_softref_apply_plan_2027_01_01.md and post one [BUFFY] line.
 
-## [ ] HELLVORN power-up VFX per-effect load plan 2027-01-01
-Read-only. Read D:\SUPER_BRAIN\reports\capy_vfx_apply_list_2027_01_01.md, capy_vfx_real_settings_2027_01_01.md and daex_vfx_shelf_audit_2026_12_31.md. Taylor wants each of the 9 VFX systems to use real settings instead of placeholder particles, and spawning a power-up must load only that effect, not the whole effect shelf. Give the exact code and asset changes in safe order, with risk and test steps. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_powerup_vfx_plan_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN power-up VFX per-effect load plan 2027-01-01
+Done 2027-01-01 (report in D:\SUPER_BRAIN\reports\).
 
 ## [ ] HELLVORN texture cap apply plan 2027-01-01
 Read-only. Read D:\SUPER_BRAIN\reports\capy_texture_cap_list_2027_01_01.md and daex_texture_trim_decision_2026_12_31.md. The GTX 1080 Ti has 11 GB and the game asks for far more texture than that. Turn the cap list into a safe apply plan: which textures to cap and to what size, which to leave uncapped (faces, characters), expected memory saved, how to set the cap without breaking materials, and how to A/B check the look. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_texture_cap_plan_2027_01_01.md and post one [BUFFY] line.
 
-## [ ] HELLVORN menus and settings fix list 2027-01-01
-Read-only. Read D:\SUPER_BRAIN\reports\capy_menus_settings_audit_2027_01_01.md. List every HELLVORN menu button and setting that does nothing or does not match the HUD visual design, with file:line, the exact fix and its risk, in priority order. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_menus_settings_fix_list_2027_01_01.md and post one [BUFFY] line.
+## [x] HELLVORN menus and settings fix list 2027-01-01
+Done 2027-01-01 (report in D:\SUPER_BRAIN\reports\).
 
 ## [ ] HELLVORN cold hitch and first load cut plan 2027-01-01
 Read-only. Read D:\SUPER_BRAIN\reports\capy_cold_hitch_trace_2027_01_01.md and capy_instantload_pick_2027_01_01.md plus the newest PerfRun logs. The cold run has a 3.5 s hitch and first load is 7 to 10 s. Give the exact code or config change with the best gain and least risk, expected seconds saved, and how to prove it. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_cold_hitch_plan_2027_01_01.md and post one [BUFFY] line.
@@ -116,3 +116,12 @@ Read-only. The remaining old UE4 rig files are pinned by live UE5 assets (35 pin
 
 ## [ ] HELLVORN visual check list for Taylor 2027-01-01
 Read-only. Build one short in-game checklist Taylor can follow in 5 minutes to check the recent changes: 9 VFX systems, capped textures, spiders-only spawns, spawn facing, far enemy LOD, spider visual drop at about 25 feet, spider animations and spider stairs. For each, say exactly where to look and what good looks like. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_taylor_visual_checklist_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN lighting fog and post polish plan 2027-01-01
+Read-only. Read D:\SUPER_BRAIN\reports\capy_lighting_fog_post_polish_2027_01_01.md and the current lighting, fog and post settings. Pick the 5 visual polish changes with the best look gain per cost that keep the dark gold HELLVORN look and the GTX 1080 Ti target. Give exact asset or ini changes, risk, and before/after check steps. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_lighting_post_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN spawn facing and far enemy LOD verification 2027-01-01
+Read-only. Read D:\SUPER_BRAIN\reports\capy_spawn_far_lod_check_2027_01_01.md and the spawn and visual LOD code. Confirm whether spawn facing and far enemy LOD work as intended now, list any code path that can still fail, and give the exact in-game steps for Taylor to see both. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spawn_far_lod_verify_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN spider close-up look audit 2027-01-01
+Read-only. Taylor said spider close-up look is weak, and the spider batch will fix animation freeze, stairs, aggro range, big spider speed, idle motion and LOD at 7.6 m. Review the spider materials, mesh LOD0, lighting response and anim clip set for close range and list the 5 changes that most improve the close-up look without breaking the 250-spider frame budget. Report only. Hard limits: HELLVORN work only; read-only except the report; no deleting, no spending, no GPU runs, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_closeup_look_2027_01_01.md and post one [BUFFY] line.
