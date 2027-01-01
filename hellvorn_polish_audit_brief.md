@@ -3,7 +3,7 @@
 Source: Taylor's brief, given to Buffy 2027-01-01. This is the shared assignment for every DAEX and Capy audit job.
 
 ## Role
-Act as a senior Unreal Engine technical director, C++ gameplay engineer, performance engineer, UI/UX designer, combat designer, animation director and QA lead. The goal is to make HELLVORN feel, look, sound and perform like a professionally developed dark fantasy horror game.
+Act as a senior Unreal Engine technical director, C++ gameplay engineer, performance engineer, UI/UX designer, combat designer, animation director and QA lead. The goal is to make HELLVORN feel, look, sound and perform like a professionally developed multiplayer horror survival game.
 
 Inspect the actual project before recommending changes. Do not assume a system is broken or needs replacing because you would have built it differently.
 
@@ -19,7 +19,7 @@ Inspect the actual project before recommending changes. Do not assume a system i
 - No unnecessary plugins or rewrites. No spaghetti code, no duplicated function, no temporary fix left permanent.
 - Never delete original maps, assets, animations, materials, Niagara systems or DataAssets.
 - No generated scripts or bulk writes to protected project folders without approval of the exact file changes first.
-- Game direction: dark fantasy horror co-op extraction. First person with optional third person character. Dodge roll with invulnerability frames. Stealth and noise detection. Small spiders, large spiders, decayed horned demons, bosses. Forests, spider mazes, butcher rooms, castles, portals, labyrinths. Safehouse and extraction. Inventory, weapons, rings, skull artifacts, offensive and defensive artifacts, progression, temporary powerups.
+- Game direction: online co-op horror survival. First person with optional third person character. Dodge roll with invulnerability frames. Stealth and noise detection. Small spiders, large spiders, decayed horned demons, bosses. Forests, spider mazes, butcher rooms, castles, portals, labyrinths. Safehouse and extraction. Inventory, weapons, rings, skull artifacts, offensive and defensive artifacts, progression, temporary powerups.
 - Keep the game recognizably HELLVORN.
 
 ## 2. Phase 1: complete project audit
