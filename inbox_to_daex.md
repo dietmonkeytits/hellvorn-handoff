@@ -37,3 +37,27 @@ Read-only. Build a short digest Taylor reads each morning: the 5 biggest wins, a
 
 ## [ ] HELLVORN spider spawn fade in plan 2027-01-01
 Read-only. Taylor wants newly spawned spiders to fade in instead of popping in, as the soft replacement for the dropped spawn puff. Find how spiders are spawned and which material instances they use, then write the cheapest fade: dithered or translucent, about 0.4 to 0.6 s, the exact material parameter or code line to drive it, whether one dynamic material instance per spider is safe at 250 alive or a shared batch update is needed, and the frame cost. No dust puff, no particle spawn. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_spider_spawn_fade_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN corpse cleanup and despawn plan 2027-01-01
+Read-only. Plan corpse handling: spiders despawn after about 10 s, pooled so no churn at 250 alive, a fade out instead of a hard pop, no corpse left blocking a doorway or a stair, and dead bodies do not keep animation or sound cost. Name the exact spawner and manager functions, the smallest safe change, and the frame cost. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_corpse_cleanup_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN hit and spawn VFX plan 2027-01-01
+Read-only. Plan the small VFX set Taylor approved: an ichor puff at the hit point, a muzzle light on fire, and nothing on spawn except the fade in. Cap every particle so 250 spiders do not stack effects. Name the effect assets already in the project, the exact code hook, the count cap, and the frame cost. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_hit_vfx_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN extract and death end screen plan 2027-01-01
+Read-only. Plan the end of a raid: the extract screen and the death screen each show what happened, what was kept and a clear single next step, with one button back to the lobby. Name the exact widgets, the current dead ends, and the smallest safe change per screen. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_end_screen_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN audio mix balance plan 2027-01-01
+Read-only. Plan one audio mix pass: footsteps by surface, door sound, tower room bed, spider screams by size, gun fire and hit confirm, all balanced so no single sound swamps the mix. Give the current volumes and attenuation from the code, the target values, and how to test in one room. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_audio_mix_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN first five minutes guidance plan 2027-01-01
+Read-only. Plan the first five minutes: the shortest hint set that teaches move, aim, reload, extract, and what to do when a swarm spawns, shown once and never again after the player learns it. Name the exact place to show each hint, the save flag, and the text. No camera motion. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_first_five_minutes_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN damage numbers style plan 2027-01-01
+Read-only. Plan the damage number look: world space text at the hit point, a short pop and bounce, stacked offsets for fast hits, red and bigger for a crit on head or leg sever, and bDamageNumbers as the on and off switch. Pooled so 250 spiders cost nothing extra. Name the widget, the code hook, the stack rule, and the frame budget. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_damage_numbers_style_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN visual before and after plan 2027-01-01
+Read-only. Plan a repeatable visual check: the same 6 camera positions in the Hellscape level, a screenshot set before any polish change and after each one, so Taylor can see what each setting did. Give the exact console commands and the folder to save into. Take no screenshots and change nothing. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_visual_before_after_plan_2027_01_01.md and post one [BUFFY] line.
+
+## [ ] HELLVORN weapon swap and reload timing plan 2027-01-01
+Read-only. Plan weapon handling: a timed swap with a short lower and raise, reload length matched to the reload animation so the gun cannot shoot early or feel stuck, and ammo counted per gun at pickup. Give the current timings from the code and the target table. Hard limits: read-only except the report; no deletes, no spending, no GPU, no editor or build, Reason Low. Save to D:\SUPER_BRAIN\reports\daex_weapon_timing_plan_2027_01_01.md and post one [BUFFY] line.
